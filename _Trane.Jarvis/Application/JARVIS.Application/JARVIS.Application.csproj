@@ -1,0 +1,31 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Services\**" />
+    <EmbeddedResource Remove="Services\**" />
+    <None Remove="Services\**" />
+  </ItemGroup>
+
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.0.3" />
+    <PackageReference Include="FluentValidation" Version="11.11.0" />
+    <PackageReference Include="Microsoft.Extensions.Options" Version="9.0.0" />
+    <PackageReference Include="System.IdentityModel.Tokens.Jwt" Version="8.3.0" />
+  </ItemGroup>
+  
+  <ItemGroup>
+    <ProjectReference Include="..\..\..\JARVIS.Infrastructure.Mailing\JARVIS.Infrastructure.Mailing.csproj" />
+    <ProjectReference Include="..\..\..\_Adapters\Driven\JARVIS.Infrastructure.LDAP\JARVIS.Infrastructure.LDAP.csproj" />
+    <ProjectReference Include="..\..\..\_Adapters\Driven\JARVIS.Infrastructure.Logging\JARVIS.Infrastructure.Logging.csproj" />
+    <ProjectReference Include="..\..\..\_Adapters\Driven\JARVIS.Infrastructure.Mailing\JARVIS.Infrastructure.Mailing.csproj" />
+    <ProjectReference Include="..\..\Domain\JARVIS.Domain\JARVIS.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,10 @@
+﻿CREATE TABLE [dbo].[Article]
+(
+	[ArticleId] INT IDENTITY(1,1) NOT NULL,
+	ArticleName VARCHAR(50) NOT NULL,
+	Description		NVARCHAR(255) NOT NULL,
+    CreatedAt		DATETIME CONSTRAINT DF_Area_CreatedAt DEFAULT(GETDATE()),
+    UpdatedAt		DATETIME CONSTRAINT DF_Area_UpdatedAt DEFAULT(GETDATE()),
+    DeletedAt		DATETIME
+	CONSTRAINT PK_Article PRIMARY KEY (ArticleId)
+)

@@ -1,0 +1,14 @@
+﻿CREATE TABLE dbo.[Vlan] (
+    AssetId		VARCHAR(16) NOT NULL,
+    VlanName	VARCHAR(50) NOT NULL,
+	IpScope		NVARCHAR(100) NOT NULL,
+	AreaId		INT NOT NULL,
+	FixedRange	NVARCHAR(100) NOT NULL,
+	DynamicRange NVARCHAR(100) NOT NULL,
+	Mask		NVARCHAR(100) NOT NULL,
+	Gateway		NVARCHAR(255) NOT NULL,
+    CreatedAt	DATETIME NOT NULL,
+    UpdatedAt	DATETIME NULL,
+    DeletedAt	DATETIME NULL
+);
+GO

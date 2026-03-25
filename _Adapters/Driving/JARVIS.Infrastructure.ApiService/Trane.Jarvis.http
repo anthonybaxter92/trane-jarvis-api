@@ -1,0 +1,6 @@
+@Trane.Jarvis_HostAddress = http://localhost:5223
+
+GET {{Trane.Jarvis_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,10 @@
+﻿CREATE TABLE PatchPanelNode
+(
+	PatchPanelNodeId INT IDENTITY(1,1) NOT NULL,
+	PatchPanelName	VARCHAR(50)	NOT NULL,
+	NodeName		VARCHAR(50)	NOT NULL,
+	CreatedAt	DATETIME NOT NULL CONSTRAINT DF_PatchPanelNode_CreatedAt DEFAULT(GETDATE()),
+    UpdatedAt	DATETIME NULL CONSTRAINT DF_PatchPanelNode_UpdatedAt DEFAULT(GETDATE()),
+    DeletedAt	DATETIME NULL
+)
+

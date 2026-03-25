@@ -1,0 +1,721 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driving/JARVIS.Infrastructure.ApiService/JARVIS.Infrastructure.ApiService.csproj": {}
+  },
+  "projects": {
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/JARVIS.Infrastructure.LDAP.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/JARVIS.Infrastructure.LDAP.csproj",
+        "projectName": "JARVIS.Infrastructure.LDAP",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/JARVIS.Infrastructure.LDAP.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "System.DirectoryServices.AccountManagement": {
+              "target": "Package",
+              "version": "[9.0.1, )"
+            },
+            "System.DirectoryServices.Protocols": {
+              "target": "Package",
+              "version": "[9.0.1, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/JARVIS.Infrastructure.Logging.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/JARVIS.Infrastructure.Logging.csproj",
+        "projectName": "JARVIS.Infrastructure.Logging",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/JARVIS.Infrastructure.Logging.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.ApplicationInsights": {
+              "target": "Package",
+              "version": "[2.22.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Abstractions": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.Configuration.Binder": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Mailing/JARVIS.Infrastructure.Mailing.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Mailing/JARVIS.Infrastructure.Mailing.csproj",
+        "projectName": "JARVIS.Infrastructure.Mailing",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Mailing/JARVIS.Infrastructure.Mailing.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Mailing/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "CoreHtmlToImage": {
+              "target": "Package",
+              "version": "[1.0.6, )"
+            },
+            "Microsoft.VisualStudio.Azure.Containers.Tools.Targets": {
+              "target": "Package",
+              "version": "[1.11.1, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            },
+            "Serilog.Extensions.Logging.File": {
+              "target": "Package",
+              "version": "[1.1.0, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[5.6.3, )"
+            },
+            "Wkhtmltopdf.NetCore": {
+              "target": "Package",
+              "version": "[3.0.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.MSSQL/JARVIS.Infrastructure.MSSQL.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.MSSQL/JARVIS.Infrastructure.MSSQL.csproj",
+        "projectName": "JARVIS.Infrastructure.MSSQL",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.MSSQL/JARVIS.Infrastructure.MSSQL.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.MSSQL/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Dapper": {
+              "target": "Package",
+              "version": "[2.1.66, )"
+            },
+            "System.Data.SqlClient": {
+              "target": "Package",
+              "version": "[4.8.6, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driving/JARVIS.Infrastructure.ApiService/JARVIS.Infrastructure.ApiService.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driving/JARVIS.Infrastructure.ApiService/JARVIS.Infrastructure.ApiService.csproj",
+        "projectName": "JARVIS.Infrastructure.ApiService",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driving/JARVIS.Infrastructure.ApiService/JARVIS.Infrastructure.ApiService.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driving/JARVIS.Infrastructure.ApiService/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Application/JARVIS.Application/JARVIS.Application.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Application/JARVIS.Application/JARVIS.Application.csproj"
+              },
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Infrastructure/JARVIS.Infrastructure/JARVIS.Infrastructure.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Infrastructure/JARVIS.Infrastructure/JARVIS.Infrastructure.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Azure.Identity": {
+              "target": "Package",
+              "version": "[1.13.0, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.11.0, )"
+            },
+            "FluentValidation.AspNetCore": {
+              "target": "Package",
+              "version": "[11.3.0, )"
+            },
+            "Microsoft.ApplicationInsights.AspNetCore": {
+              "target": "Package",
+              "version": "[2.22.0, )"
+            },
+            "Microsoft.AspNetCore.OpenApi": {
+              "target": "Package",
+              "version": "[8.0.11, )"
+            },
+            "Swashbuckle.AspNetCore": {
+              "target": "Package",
+              "version": "[6.6.2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.AspNetCore.App": {
+              "privateAssets": "none"
+            },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Application/JARVIS.Application/JARVIS.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Application/JARVIS.Application/JARVIS.Application.csproj",
+        "projectName": "JARVIS.Application",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Application/JARVIS.Application/JARVIS.Application.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Application/JARVIS.Application/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/JARVIS.Infrastructure.LDAP.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/JARVIS.Infrastructure.LDAP.csproj"
+              },
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/JARVIS.Infrastructure.Logging.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/JARVIS.Infrastructure.Logging.csproj"
+              },
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Mailing/JARVIS.Infrastructure.Mailing.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Mailing/JARVIS.Infrastructure.Mailing.csproj"
+              },
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Domain/JARVIS.Domain/JARVIS.Domain.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Domain/JARVIS.Domain/JARVIS.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "BCrypt.Net-Next": {
+              "target": "Package",
+              "version": "[4.0.3, )"
+            },
+            "FluentValidation": {
+              "target": "Package",
+              "version": "[11.11.0, )"
+            },
+            "Microsoft.Extensions.Options": {
+              "target": "Package",
+              "version": "[9.0.0, )"
+            },
+            "System.IdentityModel.Tokens.Jwt": {
+              "target": "Package",
+              "version": "[8.3.0, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Domain/JARVIS.Domain/JARVIS.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Domain/JARVIS.Domain/JARVIS.Domain.csproj",
+        "projectName": "JARVIS.Domain",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Domain/JARVIS.Domain/JARVIS.Domain.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Domain/JARVIS.Domain/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Infrastructure/JARVIS.Infrastructure/JARVIS.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Infrastructure/JARVIS.Infrastructure/JARVIS.Infrastructure.csproj",
+        "projectName": "JARVIS.Infrastructure",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Infrastructure/JARVIS.Infrastructure/JARVIS.Infrastructure.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Infrastructure/JARVIS.Infrastructure/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.MSSQL/JARVIS.Infrastructure.MSSQL.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.MSSQL/JARVIS.Infrastructure.MSSQL.csproj"
+              },
+              "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Domain/JARVIS.Domain/JARVIS.Domain.csproj": {
+                "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Domain/JARVIS.Domain/JARVIS.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "dependencies": {
+            "Microsoft.Data.SqlClient": {
+              "target": "Package",
+              "version": "[6.0.1, )"
+            },
+            "Newtonsoft.Json": {
+              "target": "Package",
+              "version": "[13.0.3, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj",
+        "projectName": "JARVIS.Shared",
+        "projectPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/JARVIS.Shared.csproj",
+        "packagesPath": "/Users/antoniobaez/.nuget/packages/",
+        "outputPath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/",
+        "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "/usr/local/share/dotnet/sdk/NuGetFallbackFolder"
+        ],
+        "configFilePaths": [
+          "/Users/antoniobaez/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.404/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>JARVIS.Infrastructure.ApiService</name>
+    </assembly>
+    <members>
+        <member name="T:JARVIS.Infrastructure.ApiService.Endpoints.AuthEndpoints">
+            <summary>
+            AuthEndpoints
+            </summary>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Endpoints.AuthEndpoints.MapAuthEndpoints(Microsoft.AspNetCore.Builder.WebApplication)">
+            <summary>
+            MapAuthEndpoints
+            </summary>
+            <param name="app"></param>
+        </member>
+        <member name="T:JARVIS.Infrastructure.ApiService.Endpoints.EmployeeEndpoints">
+            <summary>
+            EmployeeEndpoints
+            </summary>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Endpoints.EmployeeEndpoints.MapEmployeeEndpoints(Microsoft.AspNetCore.Builder.WebApplication)">
+            <summary>
+            MapEmployeeEndpoints
+            </summary>
+            <param name="app"></param>
+        </member>
+        <member name="T:JARVIS.Infrastructure.ApiService.Endpoints.CatalogsEndpoints">
+            <summary>
+            SurveysEndpoints
+            </summary>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Endpoints.CatalogsEndpoints.MapCatalogsEndpoints(Microsoft.AspNetCore.Builder.WebApplication)">
+            <summary>
+            MapItemsEndpoints
+            </summary>
+            <param name="app"></param>
+        </member>
+        <member name="T:JARVIS.Infrastructure.ApiService.Endpoints.EquipmentEndpoints">
+            <summary>
+            SurveysEndpoints
+            </summary>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Endpoints.EquipmentEndpoints.MapItemsEndpoints(Microsoft.AspNetCore.Builder.WebApplication)">
+            <summary>
+            MapItemsEndpoints
+            </summary>
+            <param name="app"></param>
+        </member>
+        <member name="T:JARVIS.Infrastructure.ApiService.Endpoints.NetworkEndpoints">
+            <summary>
+            NetworkEndpoints
+            </summary>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Endpoints.NetworkEndpoints.MapNetworksEndpoints(Microsoft.AspNetCore.Builder.WebApplication)">
+            <summary>
+            MapNetworksEndpoints
+            </summary>
+            <param name="app"></param>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Endpoints.ReportingEndpoints.MapReportingEndpoints(Microsoft.AspNetCore.Builder.WebApplication)">
+            <summary>
+            MapReportingEndpoints
+            </summary>
+            <param name="app"></param>
+        </member>
+        <member name="T:JARVIS.Infrastructure.ApiService.Extensions.ServiceExtensions">
+            <summary>
+            ServiceExtensions
+            </summary>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Extensions.ServiceExtensions.RegisterServices(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            RegisterServices
+            </summary>
+            <param name="services"></param>
+        </member>
+        <member name="T:JARVIS.Infrastructure.ApiService.Extensions.ValidatorExtensions">
+            <summary>
+            ValidatorExtensions
+            </summary>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Extensions.ValidatorExtensions.AddValidators(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            AddValidators
+            </summary>
+            <param name="services"></param>
+        </member>
+        <member name="T:JARVIS.Infrastructure.ApiService.Setup.ParamsSetup">
+            <summary>
+            ParamsSetup
+            </summary>
+        </member>
+        <member name="M:JARVIS.Infrastructure.ApiService.Setup.ParamsSetup.ConfigureParams(Microsoft.Extensions.DependencyInjection.IServiceCollection,Microsoft.Extensions.Configuration.IConfiguration)">
+            <summary>
+            ConfigureParams
+            </summary>
+            <param name="services"></param>
+            <param name="configuration"></param>
+        </member>
+        <member name="T:SCA.Infrastructure.ApiService.Setup.SwaggerSetup">
+            <summary>
+            SwaggerSetup
+            </summary>
+        </member>
+        <member name="M:SCA.Infrastructure.ApiService.Setup.SwaggerSetup.ConfigureSwagger(Microsoft.Extensions.DependencyInjection.IServiceCollection)">
+            <summary>
+            ConfigureSwagger
+            </summary>
+            <param name="services"></param>
+        </member>
+        <member name="M:SCA.Infrastructure.ApiService.Setup.SwaggerSetup.ConfigureSwagger(Microsoft.AspNetCore.Builder.IApplicationBuilder)">
+            <summary>
+            ConfigureSwagger
+            </summary>
+            <param name="app"></param>
+        </member>
+    </members>
+</doc>

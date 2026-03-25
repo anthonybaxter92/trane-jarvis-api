@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "GOzRsONOJu4=",
+  "success": true,
+  "projectFilePath": "/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/JARVIS.Infrastructure.LDAP.csproj",
+  "expectedPackageFiles": [
+    "/Users/antoniobaez/.nuget/packages/microsoft.bcl.cryptography/9.0.1/microsoft.bcl.cryptography.9.0.1.nupkg.sha512",
+    "/Users/antoniobaez/.nuget/packages/system.configuration.configurationmanager/9.0.1/system.configuration.configurationmanager.9.0.1.nupkg.sha512",
+    "/Users/antoniobaez/.nuget/packages/system.diagnostics.eventlog/9.0.1/system.diagnostics.eventlog.9.0.1.nupkg.sha512",
+    "/Users/antoniobaez/.nuget/packages/system.directoryservices/9.0.1/system.directoryservices.9.0.1.nupkg.sha512",
+    "/Users/antoniobaez/.nuget/packages/system.directoryservices.accountmanagement/9.0.1/system.directoryservices.accountmanagement.9.0.1.nupkg.sha512",
+    "/Users/antoniobaez/.nuget/packages/system.directoryservices.protocols/9.0.1/system.directoryservices.protocols.9.0.1.nupkg.sha512",
+    "/Users/antoniobaez/.nuget/packages/system.formats.asn1/9.0.1/system.formats.asn1.9.0.1.nupkg.sha512",
+    "/Users/antoniobaez/.nuget/packages/system.security.cryptography.protecteddata/9.0.1/system.security.cryptography.protecteddata.9.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

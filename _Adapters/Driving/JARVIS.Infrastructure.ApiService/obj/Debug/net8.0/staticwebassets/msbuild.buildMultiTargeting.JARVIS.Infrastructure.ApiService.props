@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="../build/JARVIS.Infrastructure.ApiService.props" />
+</Project>

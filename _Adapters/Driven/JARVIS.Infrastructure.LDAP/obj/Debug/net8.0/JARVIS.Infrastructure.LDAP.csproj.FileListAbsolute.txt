@@ -1,0 +1,16 @@
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/bin/Debug/net8.0/JARVIS.Infrastructure.LDAP.deps.json
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/bin/Debug/net8.0/JARVIS.Infrastructure.LDAP.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/bin/Debug/net8.0/JARVIS.Infrastructure.LDAP.pdb
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/bin/Debug/net8.0/JARVIS.Shared.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/bin/Debug/net8.0/JARVIS.Shared.pdb
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.Infrastructure.LDAP.csproj.AssemblyReference.cache
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.Infrastructure.LDAP.GeneratedMSBuildEditorConfig.editorconfig
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.Infrastructure.LDAP.AssemblyInfoInputs.cache
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.Infrastructure.LDAP.AssemblyInfo.cs
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.Infrastructure.LDAP.csproj.CoreCompileInputs.cache
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.Infrastructure.LDAP.sourcelink.json
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.I.7375CE6D.Up2Date
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.Infrastructure.LDAP.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/refint/JARVIS.Infrastructure.LDAP.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/JARVIS.Infrastructure.LDAP.pdb
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.LDAP/obj/Debug/net8.0/ref/JARVIS.Infrastructure.LDAP.dll

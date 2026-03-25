@@ -1,0 +1,8 @@
+﻿CREATE TABLE dbo.EmployeeRole (
+    RoleId		INT IDENTITY(1,1) NOT NULL,
+    RoleName	VARCHAR(50) NOT NULL,
+    CreateAT	DATETIME2 CONSTRAINT DF_EmployeeRole_CreateAT DEFAULT(GETDATE()),
+    UpdatedAT	DATETIME2 CONSTRAINT DF_EmployeeRole_UpdatedAT DEFAULT(GETDATE()),
+    CONSTRAINT PK_EmployeeRole PRIMARY KEY(RoleId)
+);
+GO

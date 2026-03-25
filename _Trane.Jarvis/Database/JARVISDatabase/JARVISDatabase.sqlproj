@@ -1,0 +1,211 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="4.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <Name>JARVISDatabase</Name>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectVersion>4.1</ProjectVersion>
+    <ProjectGuid>{4980d2ad-8711-41ac-ad4d-5422672eb8ce}</ProjectGuid>
+    <DSP>Microsoft.Data.Tools.Schema.Sql.Sql160DatabaseSchemaProvider</DSP>
+    <OutputType>Database</OutputType>
+    <RootPath>
+    </RootPath>
+    <RootNamespace>JARVISDatabase</RootNamespace>
+    <AssemblyName>JARVISDatabase</AssemblyName>
+    <ModelCollation>1033, CI</ModelCollation>
+    <DefaultFileStructure>BySchemaAndSchemaType</DefaultFileStructure>
+    <DeployToDatabase>True</DeployToDatabase>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetLanguage>CS</TargetLanguage>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <SqlServerVerification>False</SqlServerVerification>
+    <IncludeCompositeObjects>True</IncludeCompositeObjects>
+    <TargetDatabaseSet>True</TargetDatabaseSet>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\Release\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>False</TreatWarningsAsErrors>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\Debug\</OutputPath>
+    <BuildScriptName>$(MSBuildProjectName).sql</BuildScriptName>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <VisualStudioVersion Condition="'$(VisualStudioVersion)' == ''">11.0</VisualStudioVersion>
+    <!-- Default to the v11.0 targets path if the targets file for the current VS version is not found -->
+    <SSDTExists Condition="Exists('$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets')">True</SSDTExists>
+    <VisualStudioVersion Condition="'$(SSDTExists)' == ''">11.0</VisualStudioVersion>
+  </PropertyGroup>
+  <Import Condition="'$(SQLDBExtensionsRefPath)' != ''" Project="$(SQLDBExtensionsRefPath)\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <Import Condition="'$(SQLDBExtensionsRefPath)' == ''" Project="$(MSBuildExtensionsPath)\Microsoft\VisualStudio\v$(VisualStudioVersion)\SSDT\Microsoft.Data.Tools.Schema.SqlTasks.targets" />
+  <ItemGroup>
+    <Folder Include="Properties" />
+    <Folder Include="dbo" />
+    <Folder Include="dbo\Stored Procedures" />
+    <Folder Include="dbo\Tables" />
+    <Folder Include="dbo\Scripts" />
+    <Folder Include="dbo\Constraints" />
+    <Folder Include="dbo\Scripts\Catalogs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Build Include="dbo\Stored Procedures\proc_EquipmentCellphoneGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EmployeeGetByEmail.sql" />
+    <Build Include="dbo\Scripts\01_Script create DB.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EmployeeDelete.sql" />
+    <Build Include="dbo\Tables\EmployeeRole.sql" />
+    <Build Include="dbo\Tables\Module.sql" />
+    <None Include="dbo\Scripts\02_Inserts.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EmployeeInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EmployeeGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EmployeeUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EmployeeGetById.sql" />
+    <Build Include="dbo\Tables\Computer.sql" />
+    <Build Include="dbo\Tables\Cellphone.sql" />
+    <Build Include="dbo\Tables\Brand.sql" />
+    <Build Include="dbo\Tables\Model.sql" />
+    <Build Include="dbo\Tables\Inventory_Categories.sql" />
+    <Build Include="dbo\Tables\AssetStatus.sql" />
+    <Build Include="dbo\Stored Procedures\GetCatalogs.sql" />
+    <Build Include="dbo\Tables\PadLock.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkSwitchGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentCellphoneInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_CellphoneUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkPadLockGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkPrinterGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkPrinterInsert.sql" />
+    <Build Include="dbo\Tables\OrderComputer.sql" />
+    <Build Include="dbo\Tables\Ritm.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrderComputerInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_RitmInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkUpsGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkVlanGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkAccessPointGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkKronosGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkIdfGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkCCTvGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkPatchPanelGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_GetAllComputersOrders.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkScannerGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkScannerInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkPadLockInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_AssetInsert.sql" />
+    <Build Include="dbo\Tables\Asset.sql" />
+    <Build Include="dbo\Stored Procedures\proc_AssetSetAssetId.sql" />
+    <Build Include="dbo\Tables\AssetType.sql" />
+    <Build Include="dbo\Stored Procedures\proc_AssetTypeGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentMobileLineGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentMobileLineInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkVlanInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkKronosInsert.sql" />
+    <Build Include="dbo\Tables\MobileLine.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkUpsInsert.sql" />
+    <Build Include="dbo\Tables\ServiceAccount.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentServiceAccountInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkCctvInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrderComputerUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentServiceAccountGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkAccessPointInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentHandHeldsInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentHandHeldsGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentOtherDeviceInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkOTDeviceInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkOTDeviceGetAll.sql" />
+    <Build Include="dbo\Tables\OrderAccessory.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrderAccessoryInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrderAccessoryGetById.sql" />
+    <Build Include="dbo\Tables\Orders.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrderAccessoryGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentAccessoryInsert.sql" />
+    <Build Include="dbo\Tables\Accessory.sql" />
+    <Build Include="dbo\Tables\MobileCapacity.sql" />
+    <Build Include="dbo\Tables\Carrier.sql" />
+    <Build Include="dbo\Tables\Itsp.sql" />
+    <Build Include="dbo\Tables\AdquisitionMethod.sql" />
+    <Build Include="dbo\Tables\MobilePlan.sql" />
+    <Build Include="dbo\Tables\Provider.sql" />
+    <Build Include="dbo\Tables\Article.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentAccessoryGetAll.sql" />
+    <Build Include="dbo\Scripts\Catalogs\Inserts_Catalogs.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrdersInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentComputerInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentComputerGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_GetComputerOrderById.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrderComputerGetAll.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrderComputerGetById.sql" />
+    <Build Include="dbo\Stored Procedures\proc_OrderAccessoryUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentCellphoneUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentMobileLineUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentAccessoryUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentComputerUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentHandHeldsUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentServiceAccountUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_EquipmentOtherDeviceUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkPadLockUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkPrinterUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkScannerUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkUpsUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkAccessPointUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkVlanUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkKronosUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkOTDeviceUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NetworkCctvUpdate.sql" />
+    <Build Include="dbo\Tables\AssetNodes.sql" />
+    <Build Include="dbo\Tables\PatchPanelNode.sql" />
+    <Build Include="dbo\Stored Procedures\proc_AssetNodesInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_AssetPortsInsert.sql" />
+    <Build Include="dbo\Stored Procedures\proc_AssetNodesDelete.sql" />
+    <Build Include="dbo\Stored Procedures\proc_AssetPortsDelete.sql" />
+    <Build Include="dbo\Stored Procedures\proc_PortStatusUpdate.sql" />
+    <Build Include="dbo\Stored Procedures\proc_NodeStatusUpdate.sql" />
+    <Build Include="dbo\Tables\CatalogType.sql" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="dbo\Tables\RolePermissions.sql" />
+    <None Include="dbo\Tables\Employee.sql" />
+    <None Include="dbo\Constraints\Constraints.sql" />
+    <None Include="dbo\Tables\Plant.sql" />
+    <None Include="dbo\Tables\PcType.sql" />
+    <None Include="dbo\Tables\Area.sql" />
+    <None Include="dbo\Tables\Ou.sql" />
+    <None Include="dbo\Tables\Node.sql" />
+    <None Include="dbo\Tables\Port.sql" />
+    <None Include="dbo\Tables\Switch.sql" />
+    <None Include="dbo\Tables\Idf.sql" />
+    <None Include="dbo\Tables\Vlan.sql" />
+    <None Include="QA_SqlSchemaCompare.scmp" />
+    <None Include="dbo\Tables\Printer.sql" />
+    <None Include="dbo\Tables\Ups.sql" />
+    <None Include="dbo\Tables\AccessPoint.sql" />
+    <None Include="dbo\Tables\Kronos.sql" />
+    <None Include="dbo\Tables\PatchPanel.sql" />
+    <None Include="dbo\Stored Procedures\proc_EquipmentOtherDeviceGetAll.sql" />
+    <None Include="dbo\Tables\Cctv.sql" />
+    <None Include="dbo\Tables\Scanner.sql" />
+    <None Include="dbo\Tables\HandHeld.sql" />
+    <None Include="dbo\Tables\OtherDevice.sql" />
+    <None Include="dbo\Tables\OTDevice.sql" />
+    <None Include="dbo\Tables\OrderStatus.sql" />
+    <None Include="dbo\Tables\OrderType.sql" />
+    <None Include="dbo\Constraints\01_Constraint Primary Key.sql" />
+    <None Include="dbo\Constraints\02_Reference FK.sql" />
+    <None Include="dbo\Constraints\03_Contraint_default.sql" />
+    <None Include="DEV_SqlSchemaCompare.scmp" />
+    <None Include="dbo\Tables\AssetPorts.sql" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,11 @@
+﻿CREATE TABLE dbo.[Node] (
+    NodeId	    INT IDENTITY(1,1) NOT NULL,
+    NodeName	VARCHAR(50) NOT NULL,
+    PatchPanelId VARCHAR(16) NOT NULL,
+    NodeStatus  VARCHAR(50) NOT NULL,
+    NodeName	VARCHAR(50) NOT NULL,
+    CreatedAt	DATETIME NOT NULL CONSTRAINT DF_Node_CreatedAt DEFAULT(GETDATE()),
+    UpdatedAt	DATETIME NULL CONSTRAINT DF_Node_UpdatedAt DEFAULT(GETDATE()),
+    DeletedAt	DATETIME NULL
+);
+GO

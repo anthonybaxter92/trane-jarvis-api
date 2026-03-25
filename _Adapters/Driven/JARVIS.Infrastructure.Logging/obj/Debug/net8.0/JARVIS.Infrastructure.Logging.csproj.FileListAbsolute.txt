@@ -1,0 +1,13 @@
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/bin/Debug/net8.0/JARVIS.Infrastructure.Logging.deps.json
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/bin/Debug/net8.0/JARVIS.Infrastructure.Logging.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/bin/Debug/net8.0/JARVIS.Infrastructure.Logging.pdb
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/JARVIS.Infrastructure.Logging.csproj.AssemblyReference.cache
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/JARVIS.Infrastructure.Logging.GeneratedMSBuildEditorConfig.editorconfig
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/JARVIS.Infrastructure.Logging.AssemblyInfoInputs.cache
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/JARVIS.Infrastructure.Logging.AssemblyInfo.cs
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/JARVIS.Infrastructure.Logging.csproj.CoreCompileInputs.cache
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/JARVIS.Infrastructure.Logging.sourcelink.json
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/JARVIS.Infrastructure.Logging.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/refint/JARVIS.Infrastructure.Logging.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/JARVIS.Infrastructure.Logging.pdb
+/Users/antoniobaez/Projects/trane-jarvis-api/_Adapters/Driven/JARVIS.Infrastructure.Logging/obj/Debug/net8.0/ref/JARVIS.Infrastructure.Logging.dll

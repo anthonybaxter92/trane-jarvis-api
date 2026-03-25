@@ -1,0 +1,10 @@
+﻿CREATE TABLE [dbo].[Itsp]
+(
+	ItspId INT Identity(1,1) NOT NULL,
+	[ItspName] VARCHAR(50) NOT NULL,
+	Description NVARCHAR(255) NOT NULL,
+    CreatedAt		DATETIME CONSTRAINT DF_Itsp_CreatedAt DEFAULT(GETDATE()),
+    UpdatedAt		DATETIME CONSTRAINT DF_Itsp_UpdatedAt DEFAULT(GETDATE()),
+    DeletedAt		DATETIME
+	CONSTRAINT PK_Itsp PRIMARY KEY (ItspName)
+)

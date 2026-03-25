@@ -1,0 +1,9 @@
+﻿CREATE TABLE [dbo].[Asset]
+(
+	ConsecutiveId INT IDENTITY(1,1) NOT NULL,
+    AssetId VARCHAR(16) NULL,
+	AssetTypeId INT NOT NULL,
+	AssetStatusName NVARCHAR(20) NOT NULL,
+	CreatedAt DATETIME CONSTRAINT DF_Asset_CreatedAt DEFAULT(GETDATE()),
+	CONSTRAINT PK_Asset PRIMARY KEY (ConsecutiveId)
+)

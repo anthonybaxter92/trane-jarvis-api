@@ -1,0 +1,21 @@
+﻿CREATE TABLE [dbo].[Computer](
+	[AssetId]			VARCHAR(16) NOT NULL,
+	[SerialNumber]		NVARCHAR(100) NOT NULL,
+	[PcTypeName]		VARCHAR(50) NOT NULL,
+	[ModelName]			VARCHAR(50) NOT NULL,
+	[Ip]				VARCHAR(30) NOT NULL,
+	[OuName]			VARCHAR(16) NOT NULL,
+	[PlantId]			INT NOT NULL,
+	[AreaId]			INT NOT NULL,
+	[StationName]		VARCHAR(50)  NOT NULL,
+	PatchPanelName    VARCHAR(50) NOT NULL,
+	[NodeName]			VARCHAR(50) NOT NULL,
+	SwitchName			VARCHAR(50) NOT NULL,
+	[PortName]			VARCHAR(20) NOT NULL,
+	[Comments]			NVARCHAR(300) NOT NULL,
+	[EnforcementOT]			BIT NOT NULL,
+	[Apps]				NVARCHAR(300) NOT NULL,
+	CreatedAt			DATETIME NOT NULL,
+    UpdatedAt			DATETIME NOT NULL,
+	DeletedAt			DATETIME NULL
+	)

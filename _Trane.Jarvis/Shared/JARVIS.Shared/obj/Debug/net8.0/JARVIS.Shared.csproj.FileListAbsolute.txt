@@ -1,0 +1,12 @@
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/bin/Debug/net8.0/JARVIS.Shared.deps.json
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/bin/Debug/net8.0/JARVIS.Shared.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/bin/Debug/net8.0/JARVIS.Shared.pdb
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/JARVIS.Shared.GeneratedMSBuildEditorConfig.editorconfig
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/JARVIS.Shared.AssemblyInfoInputs.cache
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/JARVIS.Shared.AssemblyInfo.cs
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/JARVIS.Shared.csproj.CoreCompileInputs.cache
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/JARVIS.Shared.sourcelink.json
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/JARVIS.Shared.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/refint/JARVIS.Shared.dll
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/JARVIS.Shared.pdb
+/Users/antoniobaez/Projects/trane-jarvis-api/_Trane.Jarvis/Shared/JARVIS.Shared/obj/Debug/net8.0/ref/JARVIS.Shared.dll

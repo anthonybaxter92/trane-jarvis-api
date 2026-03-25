@@ -1,0 +1,10 @@
+﻿CREATE TABLE PatchPanel
+(
+	AssetId			VARCHAR(50)	NOT NULL,
+	PatchPanelName	VARCHAR(50)	NOT NULL,
+	PlantId			INT NOT NULL,
+	IdfId			VARCHAR(16)	NOT NULL,
+	CreatedAt		DATETIME NOT NULL CONSTRAINT DF_PatchPanel_CreatedAt DEFAULT(GETDATE()),
+    UpdatedAt		DATETIME NULL CONSTRAINT DF_PatchPanel_UpdatedAt DEFAULT(GETDATE()),
+    DeletedAt		DATETIME NULL
+)

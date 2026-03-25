@@ -1,0 +1,227 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <style type="text/css">
+
+        body {{
+            font-family: 'DejaVu Sans'
+        }}
+
+        .container {{
+            width: 1054px;
+            height: 1234px;
+            padding-top: 50px;
+            padding-left: 60px;
+            padding-right: 60px;
+        }}
+        .header {{
+            display: -webkit-box; /* wkhtmltopdf uses this one */
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-pack: center; /* wkhtmltopdf uses this one */
+            -webkit-justify-content: center;
+            justify-content: center;
+            justify-content: space-between;
+            -webkit-align-items;
+            align-items: center;
+        }}
+
+        .header > h1, h2 {{
+            text-align: center;
+        }}
+
+        .title > h2, h3 {{
+            text-align: center;
+        }}
+
+        .header.logo {{
+            width: 30%;
+        }}
+
+        hr {{
+            background-color: red;
+        }}
+
+        .header-info {{
+            display: -webkit-box; /* wkhtmltopdf uses this one */
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-pack: justify; /* wkhtmltopdf uses this one */
+            -webkit-justify-content: space-between;
+            justify-content: space-between;
+            margin-top: 20px;
+        }}
+
+        .middle-info-title h3 {{
+            text-align: center;
+            background-color: rgb(192, 192, 192)
+        }}
+
+        .middle-info-selection {{
+            display: -webkit-box; /* wkhtmltopdf uses this one */
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-pack: justify; /* wkhtmltopdf uses this one */
+            -webkit-justify-content: space-between;
+            justify-content: space-between;
+        }}
+
+        .middle-info-mount {{
+            display: -webkit-box; /* wkhtmltopdf uses this one */
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-pack: justify; /* wkhtmltopdf uses this one */
+            -webkit-justify-content: space-between;
+            justify-content: space-between;
+        }}
+
+        .middle-info > p {{
+            text-align: center
+        }}
+
+        .middle-info-description {{
+            display: -webkit-box; /* wkhtmltopdf uses this one */
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-pack: justify; /* wkhtmltopdf uses this one */
+            -webkit-justify-content: space-between;
+            justify-content: space-between;
+        }}
+
+        .middle-info-description-table {{
+            /*height: 700px;*/
+            margin-bottom: 20px;
+            font-size: 13px;
+            margin-top: 20px;
+        }}
+
+        .footer-signature {{
+            margin-top: 40px;
+        }}
+
+        .footer-signature-row {{
+            margin-top: 20px;
+            display: -webkit-box; /* wkhtmltopdf uses this one */
+            display: -webkit-flex;
+            display: flex;
+        }}
+
+        .footer-signature-seller-data {{
+            height: auto;
+            display: -webkit-box; /* wkhtmltopdf uses this one */
+            display: -webkit-flex;
+            display: flex;
+            -webkit-box-pack: justify; /* wkhtmltopdf uses this one */
+            -webkit-justify-content: space-between;
+            justify-content: space-between;
+        }}
+
+        table, th, td {{
+            border: 1px solid black;
+            border-collapse: collapse;
+        }}
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <img src="data:image/png;base64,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" alt="">
+            </div>
+            <div class="title">
+                <h2>Carta de Justificacion y Asignacion de Gastos por Comprobar</h2>
+                <h3>Sigma Alimentos Comercial S.A. de C.V.</h3>
+            </div>
+        </div>
+        <hr>
+        <div class="header-info">
+            <div class="header-info-site">
+                <b>Site: {0}</b>
+            </div>
+            <div class="header-info-area">
+                <b>Area: Comercial (ruta foranea)</b>
+            </div>
+            <div class="header-info-Fecha">
+                <b>Fecha:</b>&nbsp;{0}
+            </div>
+        </div> <!-- header info-->
+
+        <div class="middle-info">
+            <div class="middle-info-title">
+                <h3>JUSTIFICACION GASTOS RUTAS FORANEAS</h3>
+            </div>
+            <div class="middle-info-selection">
+                <div><label><input type="checkbox" checked>&nbsp;Nueva Asignación</label></div>
+                <div><label><input type="checkbox">&nbsp;Reducción</label></div>
+                <div><label><input type="checkbox">&nbsp;Ampliación</label></div>
+                <div><label><input type="checkbox">&nbsp;Actualizacion de carta</label></div>
+            </div> <!-- end middle-info-selection -->
+
+            <div class="middle-info-mount">
+                <p>Importe Solicitado &nbsp;{1}</p>
+                <p>Moneda_Pesos</p>
+                <p>Importe Autorizado por contraloria &nbsp;{1}</p>
+            </div> <!-- end middle-info-selection -->
+
+            <p>Descripción de la utilizacion  y calculo del monto solicitado para pago de gastos en Rutas Foraneas y Semi Foraneas</p>
+
+            <div class="middle-info-description" style="display:flex;justify-content:space-between">
+                <div><label><input type="checkbox" checked>&nbsp;Ruta Foranea</label></div>
+                <div><label><input type="checkbox">&nbsp;Ruta Semi Foranea</label></div>
+                <div><label><input type="checkbox">&nbsp;Ruta liquidacion remota</label></div>
+            </div> <!-- middle-info-description -->
+
+            <div class="middle-info-description-table">
+                {11}
+            </div> <!-- middle-info-description-table -->
+
+            <h3 style="text-align: center; background-color: rgb(192, 192, 192)">CARTA DE ASIGNACION FONDO FIJO</h3>
+            <div class="middle-info-text">
+                <p>
+                    Con la Presente hago constar que la cantidad de <b>{1}</b> importe con letra <b>({2})</b> que se me esta depositando a la cuenta <b>{3}&nbsp;{4}</b>, es propiedad de <b>Sigma Alimentos Comercial S.A. de C.V.</b>, en la cual presto mis servicios como empleado; importe que recibo en custodia y no en propiedad para utilizarlo única y exclusivamente para cubrir los gastos menores e indispensables para las actividades que desarrollo en la ruta correspondiente, apegandome a las politicas y lineamientos establecidos para este fin, mismos que conozco.
+                </p>
+            </div> <!-- middle-info-text -->
+        </div> <!-- middle-info -->
+
+        <div class="footer-signature">
+            <div class="footer-signature-row">
+                <div class="footer-signature-seller" style="width:45%;height:150px;border:1px solid black">
+                    <h3 style="margin:0;text-align:center;border-bottom:1px solid black">Recibi gastos por cobrar</h3>
+                    <p style="margin:0;text-align:center;padding:30px 0px;border-bottom:1px solid black;">{6}</p>
+
+                    <p style="margin:0;text-align:center;border-bottom:1px solid black;">Nombre y Firma</p>
+                    <div class="footer-signature-seller-data" style="">
+                        <p style="margin:0">Num. De Nomina {7}</p>
+                        <p style="margin:0">Vendedor territorio</p>
+                    </div>
+                </div>
+                <div class="footer-signature-supervisor" style="width:45%;margin-left:10%;border:1px solid black;">
+                    <h3 style="margin:0;text-align:center;border-bottom:1px solid black">Vo. Bo</h3>
+                    <p style="margin:0;text-align:center;padding:41px 0px;border-bottom:1px solid black;">{8}</p>
+
+                    <p style="margin:0;text-align:center;">Nombre y firma Supervisor Ventas Detalle</p>
+                </div>
+            </div> <!-- footer-signature-row -->
+            <div class="footer-signature-row" style="height:150px;display:flex;margin-top:20px;">
+                <div class="footer-signature-commercial" style="width:45%;border:1px solid black;">
+                    <h3 style="margin:0;text-align:center;border-bottom:1px solid black">Vo. Bo</h3>
+                    <p style="margin:0;text-align:center;padding:38px 0px;border-bottom:1px solid black;">{9}</p>
+
+                    <p style="margin:0;text-align:center;">Nombre y Firma Responsable de Operación Comercial</p>
+                </div>
+                <div class="footer-signature-contraloria" style="width:45%;margin-left:10%;border:1px solid black;">
+
+                    <h3 style="margin:0;text-align:center;border-bottom:1px solid black">Vo. Bo</h3>
+                    <p style="margin:0;text-align:center;padding:38px 0px;border-bottom:1px solid black;">{10}</p>
+
+                    <p style="margin:0;text-align:center;">Nombre y Firma de Responsable de Contraloria Reg</p>
+                </div>
+            </div> <!-- footer-signature-row -->
+        </div> <!-- footer -->
+    </div> <!-- container -->
+
+</body>
+</html>

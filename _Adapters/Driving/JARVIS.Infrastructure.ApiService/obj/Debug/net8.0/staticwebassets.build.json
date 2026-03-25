@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "GsIK30KbXjQcFHpl6YHq637WEhwdquT1mOshgSQS/OI=",
+  "Source": "JARVIS.Infrastructure.ApiService",
+  "BasePath": "_content/JARVIS.Infrastructure.ApiService",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

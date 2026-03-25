@@ -1,0 +1,9 @@
+﻿CREATE TABLE dbo.Plant (
+    PlantId				INT IDENTITY(1,1) NOT NULL,
+    PlantName			NVARCHAR(50) NOT NULL,
+	Description	NVARCHAR(255) NOT NULL,
+    CreatedAt	DATETIME NOT NULL CONSTRAINT DF_Plant_CreatedAt DEFAULT(GETDATE()),
+    UpdatedAt	DATETIME NULL CONSTRAINT DF_Plant_UpdatedAt DEFAULT(GETDATE()),
+    DeletedAt	DATETIME NULL
+);
+GO
